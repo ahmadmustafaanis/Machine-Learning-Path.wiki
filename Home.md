@@ -1,0 +1,3 @@
+- This Repository contains the best courses/books for Machine Learning, most of them are free, and related fields such as Linear Algebra, Calculus, and Statistics. 
+- As soon as I find a course, I add in this Repo. 
+- You are most welcome to contribute to it.
